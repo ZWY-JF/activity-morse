@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>七一党日活动 | 摩斯电码解码体验</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            background: linear-gradient(135deg, #c8102e 0%, #8e0014 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 500px;
+            margin: 30px auto;
+            background: #fff;
+            border-radius: 16px;
+            padding: 40px 25px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+        .header {
+            margin-bottom: 30px;
+        }
+        h1 {
+            color: #c8102e;
+            font-size: 26px;
+            margin-bottom: 10px;
+        }
+        .subtitle {
+            color: #666;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+        .audio-player {
+            margin: 35px 0;
+        }
+        audio {
+            width: 100%;
+            border-radius: 30px;
+        }
+        .tip-box {
+            background: #fff2f2;
+            border-left: 4px solid #c8102e;
+            padding: 15px;
+            border-radius: 4px;
+            margin: 25px 0;
+            text-align: left;
+            line-height: 1.7;
+            color: #333;
+        }
+        .qrcode-wrap {
+            margin-top: 30px;
+        }
+        p {
+            color: #333;
+            margin-bottom: 15px;
+        }
+        #qrcode {
+            margin: 0 auto;
+            max-width: 100%;
+            height: auto;
+            padding: 0 px;
+            background: #fff;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>主题党日活动 ✦ 摩斯电码解码挑战</h1>
+            <div class="subtitle">请播放下方音频，完成摩斯电码解码互动</div>
+        </div>
+
+        <div class="audio-player">
+            <!-- 这里替换成你的MP3文件名 -->
+            <audio src="A single spark can start a prairie fire.mp3" controls></audio>
+        </div>
+
+        <div class="tip-box">
+            <strong>任务提示：</strong><br>
+            请认真收听音频中的摩斯电码，将其破译后得到隐藏信息，完成今天的互动体验。
+        </div>
+
+        <div class="qrcode-wrap">
+            <p>手机扫码，直接打开收听</p>
+            <div id="qrcode"></div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script>
+        new QRCode(document.getElementById("qrcode"), location.href);
+    </script>
+</body>
+</html>
